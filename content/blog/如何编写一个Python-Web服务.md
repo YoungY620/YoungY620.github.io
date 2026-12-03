@@ -8,7 +8,7 @@ author: "杨翌"
 
 ![](../assets/covers/如何编写一个Python-Web服务.jpg)
 
-最近在为一个开源社区开发一个 FAQ (Frequently Asked Questions) 服务模块, 开发语言我选择了 Python. 这也是我第一次使用 Python 编写 Web服务. 之前我一直习惯用 Java 来进行 Web 后端开发, 而我熟悉的一套最基础的 Java Web 技术栈是这样的:
+最近在为 openEuler（华为的开源操作系统）社区开发一个 FAQ (Frequently Asked Questions) 服务模块, 开发语言我选择了 Python. 这也是我第一次使用 Python 编写 Web服务. 之前我一直习惯用 Java 来进行 Web 后端开发, 而我熟悉的一套最基础的 Java Web 技术栈是这样的:
 
 - Spring X: 整个应用的框架, 这里的 'X' 包括 'boot', 'cloud', 等等
 - Mybatis/Mybatis-plus: 数据库 ORM

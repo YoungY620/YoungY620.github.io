@@ -1,7 +1,6 @@
 import { QuartzEmitterPlugin } from "../types"
 import { write } from "./helpers"
-
-const SITE_URL = "https://youngy620.github.io"
+import { SAME_AS, SITE_URL } from "../../util/identity"
 
 function firstParagraph(text: string): string {
   for (const block of text.split(/\n\s*\n/)) {
@@ -44,11 +43,7 @@ export const LlmsTxt: QuartzEmitterPlugin = () => ({
       "",
       "## Social",
       "",
-      "- [GitHub](https://github.com/YoungY620)",
-      "- [X (Twitter)](https://x.com/PakYoungE)",
-      "- [知乎](https://www.zhihu.com/people/bob-71-97)",
-      "- [Substack](https://youngpatrick.substack.com/)",
-      "- [LinkedIn](https://www.linkedin.com/in/yi-yang-377bb7266)",
+      ...SAME_AS.map((u) => `- ${u}`),
       "",
       "## Blog posts",
       "",

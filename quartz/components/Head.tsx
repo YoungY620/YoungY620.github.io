@@ -5,6 +5,42 @@ import { googleFontHref, googleFontSubsetHref } from "../util/theme"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { unescapeHTML } from "../util/escape"
 import { CustomOgImagesEmitterName } from "../plugins/emitters/ogImage"
+import { SAME_AS } from "../util/identity"
+import { readFileSync } from "fs"
+
+function mdToPlain(md: string): string {
+  return md
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, "")
+    .replace(/\[([^\]]*)\]\(([^)]*)\)/g, "$1 ($2)")
+    .replace(/\*\*([^*]+)\*\*/g, "$1")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+}
+
+// 从 about.md 的「## 常见问题」段落派生 FAQPage 结构化数据，
+// 保证可见文案是唯一事实源，编辑后 JSON-LD 自动同步
+function parseFaq(text: string): object[] {
+  const m = text.match(/##\s*常见问题[\s\S]*$/)
+  if (!m) return []
+  const blocks = m[0]
+    .split(/\n\s*\n/)
+    .map((b) => b.trim())
+    .filter(Boolean)
+  const out: object[] = []
+  for (const block of blocks) {
+    // 每段格式：「**问题**」后跟答案（可在同段换行）
+    const q = block.match(/^\*\*(.+?)\*\*\s*\n?([\s\S]*)$/)
+    if (q && q[2].trim()) {
+      out.push({
+        "@type": "Question",
+        name: mdToPlain(q[1]),
+        acceptedAnswer: { "@type": "Answer", text: mdToPlain(q[2]) },
+      })
+    }
+  }
+  return out
+}
 export default (() => {
   const Head: QuartzComponent = ({
     cfg,
@@ -48,13 +84,7 @@ export default (() => {
       email: "mailto:youngyee620@gmail.com",
       url: siteUrl,
       image: `${siteUrl}/static/icon.png`,
-      sameAs: [
-        "https://github.com/YoungY620",
-        "https://x.com/PakYoungE",
-        "https://www.zhihu.com/people/bob-71-97",
-        "https://youngpatrick.substack.com/",
-        "https://www.linkedin.com/in/yi-yang-377bb7266",
-      ],
+      sameAs: SAME_AS,
       alumniOf: [
         { "@type": "CollegeOrUniversity", name: "Northeastern University (China)" },
         { "@type": "CollegeOrUniversity", name: "Tsinghua University" },
@@ -103,52 +133,16 @@ export default (() => {
       }
       graph.push(post)
     }
-    if (fileData.slug === "about") {
-      graph.push({
-        "@type": "FAQPage",
-        mainEntity: [
-          {
-            "@type": "Question",
-            name: "Who is Yi Yang (杨翌)?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "Yi Yang is an engineer currently working at Moonshot AI, where he was a core contributor to Kimi CLI. He holds an MSc in Software Engineering from Tsinghua University. See https://youngy620.github.io/about or his resume at https://youngy620.github.io/assets/resume2026-cn.pdf.",
-            },
-          },
-          {
-            "@type": "Question",
-            name: "What are Yi Yang's research interests?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "Data security, applied cryptography, and high-performance blockchain. He published the paper BachLedger at ICPADS 2024 (https://doi.org/10.1109/ICPADS63350.2024.00087).",
-            },
-          },
-          {
-            "@type": "Question",
-            name: "What is 1024EX?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "1024EX (https://www.1024ex.com/) is an exchange Yi Yang co-founded with friends. As its founding engineer he built everything blockchain-related from scratch: the chain itself, the matching engine, and the cross-chain bridge.",
-            },
-          },
-          {
-            "@type": "Question",
-            name: "Where else does Yi Yang publish his writing?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "His site https://youngy620.github.io/ is the single source of truth; posts are then syndicated to Zhihu (https://www.zhihu.com/people/bob-71-97) and Substack (https://youngpatrick.substack.com/).",
-            },
-          },
-          {
-            "@type": "Question",
-            name: "How to contact Yi Yang?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "Email youngyee620@gmail.com or youngyee620@qq.com, or reach out via X (https://x.com/PakYoungE) or LinkedIn (https://www.linkedin.com/in/yi-yang-377bb7266).",
-            },
-          },
-        ],
-      })
+    if (fileData.slug === "about" && fileData.filePath) {
+      try {
+        const src = readFileSync(fileData.filePath, "utf-8")
+        const faq = parseFaq(src)
+        if (faq.length > 0) {
+          graph.push({ "@type": "FAQPage", mainEntity: faq })
+        }
+      } catch {
+        // 源文件不可读时跳过 FAQ 结构化数据，不影响构建
+      }
     }
     const jsonLd = JSON.stringify({ "@context": "https://schema.org", "@graph": graph })
 
