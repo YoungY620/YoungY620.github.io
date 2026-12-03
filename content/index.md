@@ -13,9 +13,9 @@ I did my undergrad at [Northeastern University](https://www.neu.edu.cn/), then m
 
 我本科毕业于[东北大学](https://www.neu.edu.cn/)，硕士就读于[清华大学软件学院](https://www.thss.tsinghua.edu.cn/)，研究方向是数据安全、应用密码学与高性能区块链，有论文发表于 ICPADS 2024（[BachLedger](https://doi.org/10.1109/ICPADS63350.2024.00087)）；也曾与朋友一起创办交易所 [1024EX](https://www.1024ex.com/)（[X @0x1024EX](https://x.com/0x1024EX)）；目前在[月之暗面](https://www.moonshot.cn/)工作，曾是 [Kimi CLI](https://github.com/MoonshotAI/kimi-cli) 的核心贡献者。
 
-The anthem lines at the top of this page were written for Northeastern University in the last century, in a China of turbulence and great change — and our own era is changing just as dramatically. They have long been a favorite of mine, and they feel especially fitting here.
+The anthem lines at the top of this page have long been a favorite of mine, and they feel especially fitting here. They were born in a turbulent China of the last century — and our own world is changing just as violently: in technology, in the economy, in politics, and in culture.
 
-页首这句东北大学校歌，诞生于上世纪风雨飘摇的中国；而今，世界同样在剧烈变化。这是我一直非常喜欢的话，放在这里也非常应景。
+页首这句东北大学校歌，我一直非常喜欢，放在这里也非常应景。它诞生于上世纪风雨飘摇的中国；而今，世界同样在剧烈变化——无论技术、经济、政治，还是文化。
 
 My beloved [master's advisor](https://www.thss.tsinghua.edu.cn/faculty/dingxuan.htm) once pointed out a flaw of mine: I always make complicated things sound too simple. On a blog, though, that might just be a strength. I hope you leave with something when you close this page. Thank you for stopping by.
 
