@@ -395,8 +395,8 @@ details.fold-section {
   }
 }
 
-/* ---------- 侧栏列表：限高可滚动 + 渐隐，兼容矮视口 ---------- */
-.sidebar .recent-notes {
+/* ---------- 侧栏列表：仅带「查看更多」的列表限高可滚动 + 渐隐 ---------- */
+.sidebar .recent-notes:has(> p) {
   flex-shrink: 1;
   min-height: 0;
   display: flex;

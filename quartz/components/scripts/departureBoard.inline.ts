@@ -1,6 +1,8 @@
 document.addEventListener("nav", () => {
-  // sidebar lists: fade only when actually scrollable
-  for (const ul of document.querySelectorAll<HTMLElement>(".sidebar ul.recent-ul")) {
+  // sidebar lists: fade only when actually scrollable (paginated lists only)
+  for (const ul of document.querySelectorAll<HTMLElement>(
+    ".sidebar .recent-notes:has(> p) ul.recent-ul",
+  )) {
     ul.classList.toggle("has-more", ul.scrollHeight > ul.clientHeight + 4)
   }
 

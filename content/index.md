@@ -5,21 +5,21 @@ title: 杨翌
 <pre class="poetry">唯知行合一方为贵，无取乎空论之滔滔。
 唯积学养气可致用，无取乎狂热之呼号。——刘半农《东北大学校歌》</pre>
 
-Hello, friend on the other side of the screen — I'm Yi Yang, someone who has always loved exploring new things.
+Hello, friend on the other side of the screen — I'm Yi Yang.
 
-屏幕前的朋友你好，我是杨翌，一个一直喜欢研究新事物的人。
+屏幕前的朋友你好，我是杨翌。
 
-I did my undergrad at Northeastern University, and my master's at the School of Software, Tsinghua University, working on data security, applied cryptography, and high-performance blockchain — with a paper at ICPADS 2024 (BachLedger). I also co-founded an exchange with friends ([1024EX](https://www.1024ex.com/)), and I now work at Moonshot AI.
+I did my undergrad at [Northeastern University](https://www.neu.edu.cn/), then my master's at the [School of Software, Tsinghua University](https://www.thss.tsinghua.edu.cn/) — data security, applied cryptography, and high-performance blockchain, with a paper at ICPADS 2024 ([BachLedger](https://doi.org/10.1109/ICPADS63350.2024.00087)). Along the way I co-founded an exchange with friends ([1024EX](https://www.1024ex.com/) · [X](https://x.com/0x1024EX)), and I now work at [Moonshot AI](https://www.moonshot.cn/), where I was a core contributor to [Kimi CLI](https://github.com/MoonshotAI/kimi-cli).
 
-我本科毕业于东北大学，硕士就读于清华大学软件学院，研究方向是数据安全、应用密码学与高性能区块链，发表过论文（ICPADS 2024，BachLedger）；也曾和朋友一起创办过交易所（[1024EX](https://www.1024ex.com/)）；目前在月之暗面工作。
+我本科毕业于[东北大学](https://www.neu.edu.cn/)，硕士就读于[清华大学软件学院](https://www.thss.tsinghua.edu.cn/)，研究方向是数据安全、应用密码学与高性能区块链，有论文发表于 ICPADS 2024（[BachLedger](https://doi.org/10.1109/ICPADS63350.2024.00087)）；也曾与朋友一起创办交易所 [1024EX](https://www.1024ex.com/)（[X @0x1024EX](https://x.com/0x1024EX)）；目前在[月之暗面](https://www.moonshot.cn/)工作，曾是 [Kimi CLI](https://github.com/MoonshotAI/kimi-cli) 的核心贡献者。
 
-The anthem line at the top of this page was written for Northeastern University in the last century, in an era of turbulence and great change in China — and our own era is changing just as dramatically. I love this line very much.
+The anthem lines at the top of this page were written for Northeastern University in the last century, in a China of turbulence and great change — and our own era is changing just as dramatically. They have long been a favorite of mine, and they feel especially fitting here.
 
-页首这句东北大学校歌，诞生于上个世纪中国一个风雨飘摇、风云巨变的时代；而如今，世界一样在剧烈地变化。这句话我非常喜欢。
+页首这句东北大学校歌，诞生于上世纪风雨飘摇的中国；而今，世界同样在剧烈变化。这是我一直非常喜欢的话，放在这里也非常应景。
 
-My dear master's advisor once said my weakness is that I always make complicated things sound too simple. But perhaps when writing a blog, that turns out to be a strength. I hope that when you close this page, you leave with something. Thank you for stopping by.
+My beloved [master's advisor](https://www.thss.tsinghua.edu.cn/faculty/dingxuan.htm) once pointed out a flaw of mine: I always make complicated things sound too simple. On a blog, though, that might just be a strength. I hope you leave with something when you close this page. Thank you for stopping by.
 
-我非常敬爱的硕士导师曾说，我的缺点是总把复杂的事情讲得太简单。但也许写博客的时候，这反而是一个优点。希望你合上这个博客的时候，能有所得。感谢大家光临。
+我敬爱的[硕士导师](https://www.thss.tsinghua.edu.cn/faculty/dingxuan.htm)曾说，我的缺点是把复杂的事情讲得太简单；但写博客时，这也许反而是优点。愿你合上这个博客时，能有所得。感谢大家光临。
 
 Writing lives in the [[blog|Blog]]; the story of me lives in [[about|About]].
 
