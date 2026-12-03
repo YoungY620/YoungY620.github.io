@@ -21,6 +21,10 @@ My beloved [master's advisor](https://www.thss.tsinghua.edu.cn/faculty/dingxuan.
 
 我敬爱的[硕士导师](https://www.thss.tsinghua.edu.cn/faculty/dingxuan.htm)曾说，我的缺点是把复杂的事情讲得太简单；但写博客时，这也许反而是优点。愿你合上这个博客时，能有所得。感谢大家光临。
 
+By the way, this little site is modeled after [jzhao.xyz](https://jzhao.xyz/) — may it, in time, grow something fun that is truly my own.
+
+顺便一提，这个小站是模仿 [jzhao.xyz](https://jzhao.xyz/) 搭建的；愿它日后也能长出属于我自己的、有趣的东西。
+
 ## Find me elsewhere / 在其他地方找到我
 
 - [[about|About]]
