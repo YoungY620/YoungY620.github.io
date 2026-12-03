@@ -8,7 +8,7 @@ cover: "../assets/covers/关于如何打入kimi内部.jpg"
 ![](../assets/covers/关于如何打入kimi内部.jpg)
 
 > 欢迎大家关注我原载本文的 X 账号，平常我也常用 X 来分享一些日常～  
-> <a href="https://x.com/Bobby___Young" class="external" target="_blank" rel="nofollow noreferrer"><span class="invisible">https://</span><span class="visible">x.com/Bobby___Young</span><span class="invisible"></span></a>
+> <a href="https://x.com/PakYoungE" class="external" target="_blank" rel="nofollow noreferrer"><span class="invisible">https://</span><span class="visible">x.com/PakYoungE</span><span class="invisible"></span></a>
 
 朋友们，可以叫我 Patrick，2026年刚刚在清华大学软件学院研究生毕业，今年年初进入 kimi 实习，而这个月正式开始以员工的身份工作了。现在也算是一个小资历了（
 

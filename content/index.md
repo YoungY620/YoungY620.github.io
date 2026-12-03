@@ -30,6 +30,7 @@ Writing lives in the [[blog|Blog]]; the story of me lives in [[about|About]].
 - [[about|About]]：关于我、在线简历与联系方式
 - [[blog|Blog]]：全部文章，以及 [[tags|按标签浏览]]
 - [GitHub](https://github.com/YoungY620)：代码与开源项目
+- [X (Twitter)](https://x.com/PakYoungE)：@PakYoungE
 - [知乎](https://www.zhihu.com/people/bob-71-97)：专栏「羊的学习」
 - [Substack](https://youngpatrick.substack.com/)：长文与 newsletter
 - [LinkedIn](https://www.linkedin.com/in/yi-yang-377bb7266)：职业经历

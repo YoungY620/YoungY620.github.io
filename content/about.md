@@ -13,6 +13,6 @@ title: About
 ## 联系方式 / Contact
 
 - 邮箱：youngyee620@qq.com
-- X (Twitter)：[@Bobby___Young](https://x.com/Bobby___Young)
+- X (Twitter)：[@PakYoungE](https://x.com/PakYoungE)
 - 知乎：[@羊阳杨](https://www.zhihu.com/people/bob-71-97)
 - Substack：[youngpatrick](https://youngpatrick.substack.com/)
