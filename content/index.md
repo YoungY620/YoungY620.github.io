@@ -21,17 +21,13 @@ My beloved [master's advisor](https://www.thss.tsinghua.edu.cn/faculty/dingxuan.
 
 我敬爱的[硕士导师](https://www.thss.tsinghua.edu.cn/faculty/dingxuan.htm)曾说，我的缺点是把复杂的事情讲得太简单；但写博客时，这也许反而是优点。愿你合上这个博客时，能有所得。感谢大家光临。
 
-Writing lives in the [[blog|Blog]]; the story of me lives in [[about|About]].
-
-文章在 [[blog|Blog]]，关于我在 [[about|About]]。
-
 ## Find me elsewhere / 在其他地方找到我
 
-- [[about|About]]：关于我、在线简历与联系方式
-- [[blog|Blog]]：全部文章，以及 [[tags|按标签浏览]]
-- [GitHub](https://github.com/YoungY620)：代码与开源项目
-- [X (Twitter)](https://x.com/PakYoungE)：@PakYoungE
-- [知乎](https://www.zhihu.com/people/bob-71-97)：专栏「羊的学习」
-- [Substack](https://youngpatrick.substack.com/)：长文与 newsletter
-- [LinkedIn](https://www.linkedin.com/in/yi-yang-377bb7266)：职业经历
-- 邮箱：youngyee620@qq.com
+- [[about|About]]
+- [[blog|Blog]] · [[tags|Tags]]
+- [GitHub](https://github.com/YoungY620)
+- [X (Twitter)](https://x.com/PakYoungE)
+- [知乎](https://www.zhihu.com/people/bob-71-97)
+- [Substack](https://youngpatrick.substack.com/)
+- [LinkedIn](https://www.linkedin.com/in/yi-yang-377bb7266)
+- Email：youngyee620@qq.com · youngyee620@gmail.com
