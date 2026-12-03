@@ -21,7 +21,6 @@ export const sharedPageComponents: SharedLayout = {
   footer: Component.Footer({
     links: {
       GitHub: "https://github.com/YoungY620",
-      "X / Twitter": "https://x.com/Bobby___Young",
       LinkedIn: "https://www.linkedin.com/in/yi-yang-377bb7266",
       知乎: "https://www.zhihu.com/people/bob-71-97",
       Substack: "https://youngpatrick.substack.com/",
