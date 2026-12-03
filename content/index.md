@@ -5,9 +5,9 @@ title: 杨翌
 <pre class="poetry">唯知行合一方为贵，无取乎空论之滔滔。
 唯积学养气可致用，无取乎狂热之呼号。——刘半农《东北大学校歌》</pre>
 
-Hello, friend on the other side of the screen — I'm Yi Yang, someone who has always loved exploring new things. This is my little [[blog|hypertext garden]] on the [[about|Internet]] — make yourself at home!
+Hello, friend on the other side of the screen — I'm Yi Yang, someone who has always loved exploring new things.
 
-屏幕前的朋友你好，我是杨翌，一个一直喜欢研究新事物的人。这是我在[[about|互联网]]上的小型[[blog|超文本花园]]——请随意！
+屏幕前的朋友你好，我是杨翌，一个一直喜欢研究新事物的人。
 
 I did my undergrad at Northeastern University, and my master's at the School of Software, Tsinghua University, working on data security, applied cryptography, and high-performance blockchain — with a paper at ICPADS 2024 (BachLedger). I also co-founded an exchange with friends ([1024EX](https://www.1024ex.com/)), and I now work at Moonshot AI.
 
