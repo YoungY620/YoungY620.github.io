@@ -2,6 +2,7 @@
 title: "【用Rust实现一个DEX】（1.3）去中心化提现机制"
 date: 2025-09-07
 tags: [Rust, DEX, Solana]
+author: "杨翌"
 ---
 
 还是放上代码以供参考：https://github.com/YoungY620/rust-dex

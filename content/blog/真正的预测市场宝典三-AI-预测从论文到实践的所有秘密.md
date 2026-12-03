@@ -3,6 +3,7 @@ title: "真正的预测市场宝典（三）：AI 预测，从论文到实践的
 date: 2026-09-20
 tags: [预测市场, AI, 交易]
 cover: "../assets/covers/真正的预测市场宝典三-AI-预测从论文到实践的所有秘密.jpg"
+author: "杨翌"
 ---
 
 ![](../assets/covers/真正的预测市场宝典三-AI-预测从论文到实践的所有秘密.jpg)

@@ -36,10 +36,128 @@ export default (() => {
     )
     const ogImageDefaultPath = `https://${cfg.baseUrl}/static/og-image.png`
 
+    const siteUrl = `https://${cfg.baseUrl}`
+    const canonicalUrl =
+      fileData.slug === "index" ? `${siteUrl}/` : `${siteUrl}/${fileData.slug}`
+    const person = {
+      "@type": "Person",
+      "@id": `${siteUrl}/#person`,
+      name: "杨翌",
+      alternateName: "Yi Yang",
+      jobTitle: "Engineer",
+      email: "mailto:youngyee620@gmail.com",
+      url: siteUrl,
+      image: `${siteUrl}/static/icon.png`,
+      sameAs: [
+        "https://github.com/YoungY620",
+        "https://x.com/PakYoungE",
+        "https://www.zhihu.com/people/bob-71-97",
+        "https://youngpatrick.substack.com/",
+        "https://www.linkedin.com/in/yi-yang-377bb7266",
+      ],
+      alumniOf: [
+        { "@type": "CollegeOrUniversity", name: "Northeastern University (China)" },
+        { "@type": "CollegeOrUniversity", name: "Tsinghua University" },
+      ],
+      worksFor: { "@type": "Organization", name: "Moonshot AI" },
+    }
+    const graph: Record<string, unknown>[] = [
+      {
+        "@type": "WebSite",
+        "@id": `${siteUrl}/#website`,
+        url: siteUrl,
+        name: cfg.pageTitle,
+        inLanguage: ["zh-CN", "en"],
+        publisher: { "@id": `${siteUrl}/#person` },
+      },
+      person,
+      {
+        "@type": "WebPage",
+        "@id": canonicalUrl,
+        url: canonicalUrl,
+        name: title,
+        inLanguage: ["zh-CN", "en"],
+        isPartOf: { "@id": `${siteUrl}/#website` },
+        about: { "@id": `${siteUrl}/#person` },
+      },
+    ]
+    if (fileData.slug?.startsWith("blog/") && fileData.slug !== "blog/index") {
+      const post: Record<string, unknown> = {
+        "@type": "BlogPosting",
+        "@id": `${canonicalUrl}#post`,
+        headline: title,
+        url: canonicalUrl,
+        inLanguage: "zh-CN",
+        isPartOf: { "@id": `${siteUrl}/#website` },
+        author: { "@id": `${siteUrl}/#person` },
+        mainEntityOfPage: canonicalUrl,
+      }
+      const date = fileData.frontmatter?.date ?? fileData.frontmatter?.created
+      if (date) post.datePublished = new Date(date as string).toISOString()
+      const tags = fileData.frontmatter?.tags as string[] | undefined
+      if (tags?.length) post.keywords = tags.join(", ")
+      const cover = fileData.frontmatter?.cover as string | undefined
+      if (cover) {
+        const clean = cover.replace(/^\.\.\//, "/").replace(/^\.\//, "/")
+        post.image = `${siteUrl}${clean.startsWith("/") ? clean : `/${clean}`}`
+      }
+      graph.push(post)
+    }
+    if (fileData.slug === "about") {
+      graph.push({
+        "@type": "FAQPage",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "Who is Yi Yang (杨翌)?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yi Yang is an engineer currently working at Moonshot AI, where he was a core contributor to Kimi CLI. He holds an MSc in Software Engineering from Tsinghua University. See https://youngy620.github.io/about or his resume at https://youngy620.github.io/assets/resume2026-cn.pdf.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "What are Yi Yang's research interests?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Data security, applied cryptography, and high-performance blockchain. He published the paper BachLedger at ICPADS 2024 (https://doi.org/10.1109/ICPADS63350.2024.00087).",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "What is 1024EX?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "1024EX (https://www.1024ex.com/) is an exchange Yi Yang co-founded with friends. As its founding engineer he built everything blockchain-related from scratch: the chain itself, the matching engine, and the cross-chain bridge.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Where else does Yi Yang publish his writing?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "His site https://youngy620.github.io/ is the single source of truth; posts are then syndicated to Zhihu (https://www.zhihu.com/people/bob-71-97) and Substack (https://youngpatrick.substack.com/).",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How to contact Yi Yang?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Email youngyee620@gmail.com or youngyee620@qq.com, or reach out via X (https://x.com/PakYoungE) or LinkedIn (https://www.linkedin.com/in/yi-yang-377bb7266).",
+            },
+          },
+        ],
+      })
+    }
+    const jsonLd = JSON.stringify({ "@context": "https://schema.org", "@graph": graph })
+
     return (
       <head>
         <title>{title}</title>
         <meta charSet="utf-8" />
+        <link rel="canonical" href={canonicalUrl} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
         {cfg.theme.cdnCaching && cfg.theme.fontOrigin === "googleFonts" && (
           <>
             <link rel="preconnect" href="https://fonts.googleapis.com" />

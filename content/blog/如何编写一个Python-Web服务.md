@@ -3,6 +3,7 @@ title: "如何编写一个 Python Web 服务"
 date: 2021-08-20
 tags: [Python, Web]
 cover: "../assets/covers/如何编写一个Python-Web服务.jpg"
+author: "杨翌"
 ---
 
 ![](../assets/covers/如何编写一个Python-Web服务.jpg)

@@ -3,6 +3,7 @@ title: "关于如何打入 kimi 内部"
 date: 2026-07-19
 tags: [AI, 随笔]
 cover: "../assets/covers/关于如何打入kimi内部.jpg"
+author: "杨翌"
 ---
 
 ![](../assets/covers/关于如何打入kimi内部.jpg)

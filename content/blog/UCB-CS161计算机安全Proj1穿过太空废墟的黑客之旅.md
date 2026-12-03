@@ -3,6 +3,7 @@ title: "【UCB CS161 计算机安全 Proj 1】穿过太空废墟的黑客之旅"
 date: 2023-07-17
 tags: [CS161, 安全]
 cover: "../assets/covers/UCB-CS161计算机安全Proj1穿过太空废墟的黑客之旅.jpg"
+author: "杨翌"
 ---
 
 ![](../assets/covers/UCB-CS161计算机安全Proj1穿过太空废墟的黑客之旅.jpg)

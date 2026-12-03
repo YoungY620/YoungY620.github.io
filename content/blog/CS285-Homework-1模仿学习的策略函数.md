@@ -3,6 +3,7 @@ title: "【CS285 Homework 1】模仿学习的策略函数"
 date: 2023-04-01
 tags: [课程笔记, 强化学习]
 cover: "../assets/covers/CS285-Homework-1模仿学习的策略函数.jpg"
+author: "杨翌"
 ---
 
 ![](../assets/covers/CS285-Homework-1模仿学习的策略函数.jpg)

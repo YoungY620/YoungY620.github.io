@@ -3,6 +3,7 @@ title: "【CS 143 Compiler 编译原理】Assignment 3：静态语义分析"
 date: 2023-01-30
 tags: [CS143, 编译原理]
 cover: "../assets/covers/CS143-Compiler编译原理Assignment-3静态语义分析.jpg"
+author: "杨翌"
 ---
 
 ![](../assets/covers/CS143-Compiler编译原理Assignment-3静态语义分析.jpg)

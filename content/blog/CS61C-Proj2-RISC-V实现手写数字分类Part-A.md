@@ -3,6 +3,7 @@ title: "【CS61C Proj2】RISC-V 实现手写数字分类 Part A"
 date: 2023-04-25
 tags: [CS61C, RISC-V]
 cover: "../assets/covers/CS61C-Proj2-RISC-V实现手写数字分类Part-A.jpg"
+author: "杨翌"
 ---
 
 ![](../assets/covers/CS61C-Proj2-RISC-V实现手写数字分类Part-A.jpg)

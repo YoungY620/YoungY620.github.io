@@ -3,6 +3,7 @@ title: "【CS144 Lab3】实现一个TCP网络栈之发送端"
 date: 2023-05-11
 tags: [CS144, 计算机网络]
 cover: "../assets/covers/CS144-Lab3实现一个TCP网络栈之发送端.jpg"
+author: "杨翌"
 ---
 
 ![](../assets/covers/CS144-Lab3实现一个TCP网络栈之发送端.jpg)

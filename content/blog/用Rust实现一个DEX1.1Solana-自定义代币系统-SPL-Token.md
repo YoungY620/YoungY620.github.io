@@ -2,6 +2,7 @@
 title: "【用Rust实现一个DEX】（1.1）Solana 自定义代币系统：SPL Token"
 date: 2025-08-24
 tags: [Rust, DEX, Solana]
+author: "杨翌"
 ---
 
 ## 前言

@@ -2,6 +2,7 @@
 title: "Why We Need Multi-Agents?"
 date: 2026-04-01
 tags: [AI, Agent]
+author: "杨翌"
 ---
 
 # Why We Need Multi-Agents?

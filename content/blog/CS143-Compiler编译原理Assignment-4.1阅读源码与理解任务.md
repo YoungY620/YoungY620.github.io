@@ -3,6 +3,7 @@ title: "【CS 143 Compiler 编译原理】Assignment 4.1：阅读源码 & 理解
 date: 2023-02-03
 tags: [CS143, 编译原理]
 cover: "../assets/covers/CS143-Compiler编译原理Assignment-4.1阅读源码与理解任务.jpg"
+author: "杨翌"
 ---
 
 ![](../assets/covers/CS143-Compiler编译原理Assignment-4.1阅读源码与理解任务.jpg)

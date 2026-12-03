@@ -2,6 +2,7 @@
 title: "【用Rust实现一个Dex】（2.3）撮合逻辑与存储分离设计"
 date: 2025-08-03
 tags: [Rust, DEX, Solana]
+author: "杨翌"
 ---
 
 ## 2.3 撮合逻辑与存储分离设计

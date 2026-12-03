@@ -2,6 +2,7 @@
 title: "【用Rust实现一个Dex】（2.1） 订单簿基础原理"
 date: 2025-08-03
 tags: [Rust, DEX, Solana]
+author: "杨翌"
 ---
 
 完整代码以供参考：[github.com/YoungY620/rust-dex](https://github.com/YoungY620/rust-dex)

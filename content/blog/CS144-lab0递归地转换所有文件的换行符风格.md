@@ -2,6 +2,7 @@
 title: "【CS144 lab0 Generator: execution of make failed.】递归地转换所有文件的换行符风格"
 date: 2023-04-13
 tags: [CS144, 计算机网络]
+author: "杨翌"
 ---
 
 当按照文档执行 `cmake -S . -B build` 之后，执行 `cmake --build build` 出错，完整报错为：

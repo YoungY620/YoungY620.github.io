@@ -2,6 +2,7 @@
 title: "【CS 285 DRL Homework 2】Policy Gradients 策略优化"
 date: 2023-05-01
 tags: [课程笔记, 强化学习]
+author: "杨翌"
 ---
 
 # 策略优化

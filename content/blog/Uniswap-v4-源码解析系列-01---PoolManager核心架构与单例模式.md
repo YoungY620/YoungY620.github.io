@@ -2,6 +2,7 @@
 title: "Uniswap v4 源码解析系列：01 - PoolManager核心架构与单例模式"
 date: 2025-08-17
 tags: [Uniswap, DEX, 源码解析]
+author: "杨翌"
 ---
 
 ## 前言

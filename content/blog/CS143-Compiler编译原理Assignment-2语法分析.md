@@ -3,6 +3,7 @@ title: "【CS 143 Compiler 编译原理】Assignment 2：语法分析"
 date: 2023-01-17
 tags: [CS143, 编译原理]
 cover: "../assets/covers/CS143-Compiler编译原理Assignment-2语法分析.jpg"
+author: "杨翌"
 ---
 
 ![](../assets/covers/CS143-Compiler编译原理Assignment-2语法分析.jpg)

@@ -2,6 +2,7 @@
 title: "【用Rust写一个Dex】（2.2）去中心化订单簿的数据结构选择"
 date: 2025-08-03
 tags: [Rust, DEX, Solana]
+author: "杨翌"
 ---
 
 ## 2.2 去中心化订单簿的数据结构选择

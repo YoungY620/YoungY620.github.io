@@ -2,6 +2,7 @@
 title: "【用Rust写一个Dex】（2.4）两阶段交易执行模型"
 date: 2025-08-03
 tags: [Rust, DEX, Solana]
+author: "杨翌"
 ---
 
 ## 2.4 两阶段交易执行模型

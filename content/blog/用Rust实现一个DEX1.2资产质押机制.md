@@ -2,6 +2,7 @@
 title: "【用Rust实现一个DEX】（1.2）资产质押机制"
 date: 2025-08-31
 tags: [Rust, DEX, Solana]
+author: "杨翌"
 ---
 
 完整实现代码供对照阅读：https://github.com/YoungY620/rust-dex

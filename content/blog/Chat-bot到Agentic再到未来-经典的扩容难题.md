@@ -2,6 +2,7 @@
 title: "Chat-bot到Agentic再到未来：经典的扩容难题"
 date: 2026-03-15
 tags: [AI, Agent]
+author: "杨翌"
 ---
 
 # Context is All You Need?
