@@ -3,7 +3,8 @@ title: 杨翌
 ---
 
 <pre class="poetry">唯知行合一方为贵，无取乎空论之滔滔。
-唯积学养气可致用，无取乎狂热之呼号。——刘半农《东北大学校歌》</pre>
+唯积学养气可致用，无取乎狂热之呼号。</pre>
+<p class="poetry-cite">—— 刘半农《东北大学校歌》</p>
 
 Hello, friend on the other side of the screen — I'm Yi Yang.
 

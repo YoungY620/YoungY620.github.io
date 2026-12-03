@@ -49,6 +49,15 @@ pre.poetry {
   font-family: "LXGW WenKai Subset", "Songti SC", "Noto Serif SC", serif;
   font-size: 1.5rem;
   color: var(--dark);
+  margin-bottom: 0.25rem;
+}
+
+p.poetry-cite {
+  font-family: "Songti SC", "Noto Serif SC", "SimSun", serif;
+  text-align: right;
+  color: var(--gray);
+  font-size: 0.95rem;
+  margin-top: 0;
 }
 
 /* ---------- komorebi 树影动图 ---------- */
