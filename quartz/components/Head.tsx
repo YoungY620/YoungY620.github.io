@@ -4,7 +4,6 @@ import { CSSResourceToStyleElement, JSResourceToScriptElement } from "../util/re
 import { googleFontHref, googleFontSubsetHref } from "../util/theme"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { unescapeHTML } from "../util/escape"
-import { CustomOgImagesEmitterName } from "../plugins/emitters/ogImage"
 import { SAME_AS } from "../util/identity"
 import { readFileSync } from "fs"
 
@@ -67,10 +66,14 @@ export default (() => {
     const socialUrl =
       fileData.slug === "404" ? url.toString() : joinSegments(url.toString(), fileData.slug!)
 
-    const usesCustomOgImage = ctx.cfg.plugins.emitters.some(
-      (e) => e.name === CustomOgImagesEmitterName,
-    )
     const ogImageDefaultPath = `https://${cfg.baseUrl}/static/og-image.png`
+    // 文章有封面图时，直接用封面作为分享卡片；否则用默认品牌卡片
+    const coverFm = fileData.frontmatter?.cover as string | undefined
+    let ogImagePath = ogImageDefaultPath
+    if (coverFm) {
+      const clean = coverFm.replace(/^(\.\.\/|\.\/)/, "")
+      ogImagePath = clean.startsWith("http") ? clean : `https://${cfg.baseUrl}/${clean}`
+    }
 
     const siteUrl = `https://${cfg.baseUrl}`
     const canonicalUrl =
@@ -174,17 +177,13 @@ export default (() => {
         <meta property="og:description" content={description} />
         <meta property="og:image:alt" content={description} />
 
-        {!usesCustomOgImage && (
-          <>
-            <meta property="og:image" content={ogImageDefaultPath} />
-            <meta property="og:image:url" content={ogImageDefaultPath} />
-            <meta name="twitter:image" content={ogImageDefaultPath} />
-            <meta
-              property="og:image:type"
-              content={`image/${getFileExtension(ogImageDefaultPath) ?? "png"}`}
-            />
-          </>
-        )}
+        <meta property="og:image" content={ogImagePath} />
+        <meta property="og:image:url" content={ogImagePath} />
+        <meta name="twitter:image" content={ogImagePath} />
+        <meta
+          property="og:image:type"
+          content={`image/${getFileExtension(ogImagePath) ?? "png"}`}
+        />
 
         {cfg.baseUrl && (
           <>
