@@ -26,6 +26,7 @@ import ConditionalRender from "./ConditionalRender"
 import Dappled from "./Dappled"
 import DepartureBoard from "./DepartureBoard"
 import AllTags from "./AllTags"
+import CollapsibleSection from "./CollapsibleSection"
 
 export {
   ArticleTitle,
@@ -56,4 +57,5 @@ export {
   Dappled,
   DepartureBoard,
   AllTags,
+  CollapsibleSection,
 }

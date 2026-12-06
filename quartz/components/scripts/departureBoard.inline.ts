@@ -1,4 +1,15 @@
+const mqDesktop = window.matchMedia("(min-width: 800px)")
+const syncCollapsibles = () => {
+  for (const d of document.querySelectorAll<HTMLDetailsElement>("details.collapsible-section")) {
+    d.open = mqDesktop.matches
+  }
+}
+mqDesktop.addEventListener("change", syncCollapsibles)
+
 document.addEventListener("nav", () => {
+  // 桌面展开 / 移动端折叠
+  syncCollapsibles()
+
   // sidebar lists: fade only when actually scrollable (paginated lists only)
   for (const ul of document.querySelectorAll<HTMLElement>(
     ".sidebar .recent-notes:has(> p) ul.recent-ul",

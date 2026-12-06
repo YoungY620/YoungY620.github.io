@@ -56,25 +56,31 @@ export const defaultContentPageLayout: PageLayout = {
   left: [
     headerRow,
     Component.MobileOnly(Component.Spacer()),
-    Component.RecentNotes({
+    Component.CollapsibleSection({
       title: "Selected Writing",
-      limit: 5,
-      linkToMore: false,
-      showTags: false,
-      filter: (f) =>
-        [
-          "blog/清华软件914专硕2023考研初试经验贴",
-          "blog/关于如何打入kimi内部",
-          "blog/拾穗-11-6-创刊号",
-        ].includes(f.slug ?? ""),
-      sort: () => 0,
+      inner: Component.RecentNotes({
+        title: "Selected Writing",
+        limit: 5,
+        linkToMore: false,
+        showTags: false,
+        filter: (f) =>
+          [
+            "blog/清华软件914专硕2023考研初试经验贴",
+            "blog/关于如何打入kimi内部",
+            "blog/拾穗-11-6-创刊号",
+          ].includes(f.slug ?? ""),
+        sort: () => 0,
+      }),
     }),
-    Component.RecentNotes({
+    Component.CollapsibleSection({
       title: "Recent Notes",
-      limit: 3,
-      linkToMore: "blog" as SimpleSlug,
-      showTags: false,
-      filter: (f) => (f.slug?.startsWith("blog/") && f.slug !== "blog/index") ?? false,
+      inner: Component.RecentNotes({
+        title: "Recent Notes",
+        limit: 3,
+        linkToMore: "blog" as SimpleSlug,
+        showTags: false,
+        filter: (f) => (f.slug?.startsWith("blog/") && f.slug !== "blog/index") ?? false,
+      }),
     }),
   ],
   right: [
