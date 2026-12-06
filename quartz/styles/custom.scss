@@ -1,6 +1,18 @@
 @use "./base.scss";
 @use "./variables.scss" as *;
 
+/* ---------- 流式排版：窄屏自动缩小（上限即桌面默认 16px） ---------- */
+html {
+  font-size: clamp(14px, 3.82vw, 16px);
+}
+
+/* ---------- 移动端：整页禁止横向滚动，组件内部自行裁剪 ---------- */
+@media (max-width: 800px) {
+  body {
+    overflow-x: hidden;
+  }
+}
+
 /* ---------- 字体：英文罗马字 + 中文宋体 ---------- */
 body {
   font-family:
@@ -47,9 +59,10 @@ pre.poetry {
   padding: 0;
   background: none;
   font-family: "LXGW WenKai Subset", "Songti SC", "Noto Serif SC", serif;
-  font-size: 1.5rem;
+  font-size: clamp(1.25rem, 1rem + 1.6vw, 1.5rem);
   color: var(--dark);
   margin-bottom: 0.25rem;
+  white-space: pre-wrap;
 }
 
 p.poetry-cite {
@@ -413,79 +426,36 @@ details.fold-section {
   flex-shrink: 0;
 }
 
-/* ---------- 侧栏可折叠区块：桌面默认展开，移动端默认折叠 ---------- */
-details.collapsible-section {
-  & > summary {
-    display: none;
-  }
-}
-
+/* ---------- 移动端侧栏：竖排堆叠，标题独占一行 ---------- */
 @media (max-width: 800px) {
-  details.collapsible-section {
-    & > summary {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-family:
-        "DM Serif Display",
-        "Songti SC",
-        "Noto Serif SC",
-        "SimSun",
-        serif;
-      font-size: 1rem;
-      color: var(--dark);
-      cursor: pointer;
-      user-select: none;
-      list-style: none;
-      margin: 0.5rem 0;
-      white-space: nowrap;
+  .page > #quartz-body .sidebar.left {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
 
-      &::-webkit-details-marker {
-        display: none;
-      }
-
-      &::before {
-        content: "";
-        width: 11px;
-        height: 11px;
-        flex: 0 0 11px;
-        background-color: var(--dark);
-        -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
-        mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
-        -webkit-mask-size: contain;
-        mask-size: contain;
-        -webkit-mask-repeat: no-repeat;
-        mask-repeat: no-repeat;
-        transform: rotate(-90deg);
-        transition: transform 0.15s;
-      }
-    }
-
-    &[open] > summary::before {
-      transform: rotate(0deg);
-    }
-
-    & .recent-notes > h3 {
-      display: none;
+    & > .flex-component {
+      width: 100%;
     }
   }
 }
 
-/* ---------- 侧栏列表：仅带「查看更多」的列表限高可滚动 + 渐隐 ---------- */
-.sidebar .recent-notes:has(> p) {
-  flex-shrink: 1;
-  min-height: 0;
-  display: flex;
-  flex-direction: column;
-
-  & > ul.recent-ul {
-    overflow-y: auto;
+/* ---------- 侧栏列表（桌面）：仅带「查看更多」的列表限高可滚动 + 渐隐 ---------- */
+@media (min-width: 800px) {
+  .sidebar .recent-notes:has(> p) {
+    flex-shrink: 1;
     min-height: 0;
-    scrollbar-width: thin;
+    display: flex;
+    flex-direction: column;
 
-    &.has-more {
-      -webkit-mask-image: linear-gradient(#000 calc(100% - 40px), transparent 100%);
-      mask-image: linear-gradient(#000 calc(100% - 40px), transparent 100%);
+    & > ul.recent-ul {
+      overflow-y: auto;
+      min-height: 0;
+      scrollbar-width: thin;
+
+      &.has-more {
+        -webkit-mask-image: linear-gradient(#000 calc(100% - 40px), transparent 100%);
+        mask-image: linear-gradient(#000 calc(100% - 40px), transparent 100%);
+      }
     }
   }
 }

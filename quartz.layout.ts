@@ -13,11 +13,33 @@ const headerRow = Component.Flex({
 const notOnIndex = (page: { fileData: { slug?: string } }) => page.fileData.slug !== "index"
 const onlyOnIndex = (page: { fileData: { slug?: string } }) => page.fileData.slug === "index"
 
+const selectedNotes = Component.RecentNotes({
+  title: "Selected Writing",
+  limit: 3,
+  linkToMore: false,
+  showTags: false,
+  filter: (f) =>
+    [
+      "blog/清华软件914专硕2023考研初试经验贴",
+      "blog/关于如何打入kimi内部",
+      "blog/拾穗-11-6-创刊号",
+    ].includes(f.slug ?? ""),
+  sort: () => 0,
+})
+
+const recentNotes = Component.RecentNotes({
+  title: "Recent Notes",
+  limit: 3,
+  linkToMore: "blog" as SimpleSlug,
+  showTags: false,
+  filter: (f) => (f.slug?.startsWith("blog/") && f.slug !== "blog/index") ?? false,
+})
+
 // components shared across all pages
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [],
-  afterBody: [],
+  afterBody: [Component.MobileOnly(selectedNotes), Component.MobileOnly(recentNotes)],
   footer: Component.Footer({
     links: {
       GitHub: "https://github.com/YoungY620",
@@ -56,32 +78,8 @@ export const defaultContentPageLayout: PageLayout = {
   left: [
     headerRow,
     Component.MobileOnly(Component.Spacer()),
-    Component.CollapsibleSection({
-      title: "Selected Writing",
-      inner: Component.RecentNotes({
-        title: "Selected Writing",
-        limit: 5,
-        linkToMore: false,
-        showTags: false,
-        filter: (f) =>
-          [
-            "blog/清华软件914专硕2023考研初试经验贴",
-            "blog/关于如何打入kimi内部",
-            "blog/拾穗-11-6-创刊号",
-          ].includes(f.slug ?? ""),
-        sort: () => 0,
-      }),
-    }),
-    Component.CollapsibleSection({
-      title: "Recent Notes",
-      inner: Component.RecentNotes({
-        title: "Recent Notes",
-        limit: 3,
-        linkToMore: "blog" as SimpleSlug,
-        showTags: false,
-        filter: (f) => (f.slug?.startsWith("blog/") && f.slug !== "blog/index") ?? false,
-      }),
-    }),
+    Component.DesktopOnly(selectedNotes),
+    Component.DesktopOnly(recentNotes),
   ],
   right: [
     Component.DepartureBoard(),
