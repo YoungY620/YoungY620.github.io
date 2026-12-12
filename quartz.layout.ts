@@ -20,9 +20,9 @@ const selectedNotes = Component.RecentNotes({
   showTags: false,
   filter: (f) =>
     [
-      "blog/清华软件914专硕2023考研初试经验贴",
-      "blog/关于如何打入kimi内部",
-      "blog/拾穗-11-6-创刊号",
+      "blog/thss-914-exam-prep",
+      "blog/join-kimi",
+      "blog/glean-11-06-inaugural",
     ].includes(f.slug ?? ""),
   sort: () => 0,
 })
