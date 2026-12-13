@@ -96,7 +96,7 @@ Shi et al. (2023)[2] 做过一个很直接的实验：在 GSM8K 数学题中插�
 
 换一个角度。如果说信息论解释了"噪声为什么有害"，函数逼近论可以解释"为什么拆成多个简单的比一个复杂的好"。
 
-先说 MoE 原始理论里的结论。Jordan & Jacobs (1994)[3] 在论文开头就直接点明了 divide-and-conquer 的统计代价：
+先说 MoE 原始理论里的结论。Jacobs et al. (1991)[3] 在论文开头就直接点明了 divide-and-conquer 的统计代价：
 
 > "Dividing the data can have favorable consequences for the **bias** of an estimator, but it generally increases the **variance**."
 
